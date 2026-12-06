@@ -44,6 +44,7 @@ After going over a few and testing stuff out, this is an opinionated list of **t
 
 ## Media
 
+- [AudioSmith](https://actnow.dev/audiosmith) - Free, open-source native macOS app for local batch audio conversion, trimming, and loudness normalization ([GitHub](https://github.com/hehehai/AudioSmith))
 - [IINA](https://iina.io/) - Modern clean and native media player [`brew install --cask iina`]
 - [Plex Media Server](https://www.plex.tv/) - Best media server out there [`brew install --cask plex-media-server`]
 - [Spotify](https://www.spotify.com/) - Free music! [`brew install --cask spotify`]
