@@ -41,6 +41,7 @@ After going over a few and testing stuff out, this is an opinionated list of **t
 - [VMware Fusion](https://www.vmware.com/products/fusion.html) - The best VMs for Mac (it's free for personal use) [`brew install --cask vmware-fusion`]
 - [WhatsApp](https://www.whatsapp.com/) - WhatsApp Mac client [`brew install --cask whatsapp`]
 - [Zoom](https://zoom.us/) - Zoom Mac client [`brew install --cask zoom`]
+- [MagicInput](https://github.com/betoxf/Magicinput) - Share a keyboard, mouse and clipboard between two Macs or a Mac and a Windows PC over your local network, with no account [`brew install --cask betoxf/tap/magicinput`]
 
 ## Media
 
