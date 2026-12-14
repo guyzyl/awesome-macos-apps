@@ -67,6 +67,7 @@ After going over a few and testing stuff out, this is an opinionated list of **t
 - [Visual Studio Code](https://code.visualstudio.com/) - Best IDE software ever [`brew install --cask visual-studio-code`]
 - [Warp](https://www.warp.dev/) - A very fast terminal with neat modern features [`brew install --cask warp`]
 - [Wireshark](https://wireshark.org/) - The best networks protocol analyzer/sniffer [`brew install --cask wireshark`]
+- [Usagebar](https://github.com/betoxf/Usagebar) - Free menu bar app that shows your Claude Code, Codex, Cursor and other AI coding usage limits and reset times [`brew install --cask betoxf/tap/usagebar`]
 
 ## Dev - Framework Specific
 
