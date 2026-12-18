@@ -38,7 +38,7 @@ After going over a few and testing stuff out, this is an opinionated list of **t
 - [Scroll Reverser](https://pilotmoon.com/scrollreverser/) - Gives the option for having different scroll direction for the trackpad and an external mouse [`brew install --cask scroll-reverser`]
 - [Swift Quit](https://swiftquit.com/) - Automatically "quits" applications once the last window is closed [`brew install --cask swift-quit`]
 - [The Unarchiver](https://theunarchiver.com/) - "Winrar" for Mac [`brew install --cask the-unarchiver`]
-- [Top Frame](https://github.com/OLLAMA123/top-frame) - Free, open-source menu bar app that hides menu bar icons and shows CPU, GPU, memory, battery, temperature and network stats, with ping, DNS monitoring and keep-awake [[Download](https://github.com/OLLAMA123/top-frame/releases/latest)]
+- [Top Frame](https://github.com/top-frame/top-frame) - Free, open-source menu bar app that hides menu bar icons and shows CPU, GPU, memory, battery, temperature and network stats, with ping, DNS monitoring and keep-awake [[Download](https://github.com/top-frame/top-frame/releases/latest)]
 - [VMware Fusion](https://www.vmware.com/products/fusion.html) - The best VMs for Mac (it's free for personal use) [`brew install --cask vmware-fusion`]
 - [WhatsApp](https://www.whatsapp.com/) - WhatsApp Mac client [`brew install --cask whatsapp`]
 - [Zoom](https://zoom.us/) - Zoom Mac client [`brew install --cask zoom`]
