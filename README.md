@@ -63,6 +63,7 @@ After going over a few and testing stuff out, this is an opinionated list of **t
 - [Insomnia](https://insomnia.rest/products/insomnia) - Clean API client and design tool [`brew install --cask insomnia`]
 - [Sourcetree](https://www.sourcetreeapp.com/) - Clean and simple Git client app [`brew install --cask sourcetree`]
 - [Sublime Text](https://www.sublimetext.com/) - Really simple and good text/code editor [`brew install --cask sublime-text`]
+- [Superagent](https://superagent.computer/) - Open-source app where one chat runs a team of Claude Code and Codex agents, with a real browser and iOS Simulator [`brew install --cask pungme/tap/superagent`]
 - [TablePlus](https://tableplus.com/) - A clean GUI app for relational database [`brew install --cask tableplus`]
 - [Visual Studio Code](https://code.visualstudio.com/) - Best IDE software ever [`brew install --cask visual-studio-code`]
 - [Warp](https://www.warp.dev/) - A very fast terminal with neat modern features [`brew install --cask warp`]
