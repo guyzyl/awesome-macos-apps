@@ -57,6 +57,7 @@ After going over a few and testing stuff out, this is an opinionated list of **t
 
 ## Dev
 
+- [Alook](https://alook.ai) - Open-source (Apache-2.0) macOS team and community chat workspace with unlimited free channels and optional local coding agent collaboration (Claude Code, Codex, OpenCode).
 - [Fira Code](https://github.com/tonsky/FiraCode) - An open-source font designed specifically for better and easier code readability [`brew tap homebrew/cask-fonts && brew install --cask font-fira-code` + [this](https://github.com/tonsky/FiraCode/wiki#enabling-ligatures)]
 - [GitHub Desktop](https://desktop.github.com/) - Git client app for GitHub [`brew install --cask github`]
 - [HexEdit](https://hextedit.app/) - Fast and native hex editor [[Install](https://apps.apple.com/us/app/hextedit/id1557247094?mt=12&itsct=apps_box&itscg=30200)]
@@ -67,7 +68,6 @@ After going over a few and testing stuff out, this is an opinionated list of **t
 - [Visual Studio Code](https://code.visualstudio.com/) - Best IDE software ever [`brew install --cask visual-studio-code`]
 - [Warp](https://www.warp.dev/) - A very fast terminal with neat modern features [`brew install --cask warp`]
 - [Wireshark](https://wireshark.org/) - The best networks protocol analyzer/sniffer [`brew install --cask wireshark`]
-
 ## Dev - Framework Specific
 
 - [Go](https://golang.org/) - [`brew install go`]
