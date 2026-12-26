@@ -44,6 +44,7 @@ After going over a few and testing stuff out, this is an opinionated list of **t
 
 ## Media
 
+- [Chroma Audio](https://github.com/haidood/homebrew-chroma-audio) - Native Universal macOS AUv2 and VST3 audio mixing plugins with 5 permanently free effects [`brew tap haidood/chroma-audio`]
 - [IINA](https://iina.io/) - Modern clean and native media player [`brew install --cask iina`]
 - [Plex Media Server](https://www.plex.tv/) - Best media server out there [`brew install --cask plex-media-server`]
 - [Spotify](https://www.spotify.com/) - Free music! [`brew install --cask spotify`]
