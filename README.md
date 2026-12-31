@@ -51,6 +51,7 @@ After going over a few and testing stuff out, this is an opinionated list of **t
 ## Notes and Documents
 
 - [Adobe Acrobat Reader](https://get.adobe.com/reader/) - The PDF reader that sucks the least [`brew install --cask adobe-acrobat-reader`]
+- [Aloud](https://aloudapp.app) - Native Mac app that reads selected text, PDFs, screenshots and web articles aloud, with a sentence highlight [[Download](https://aloudapp.app)]
 - [Bear Notes](https://bear.app/) - A very simple, comprehensive and beautiful notes app for Mac [[Download](https://apps.apple.com/us/app/bear-beautiful-writing-app/id1091189122?ls=1&mt=12)]
 - [Microsoft Office](https://www.office.com/) - You know what it is [[Download](https://apps.apple.com/us/app-bundle/microsoft-365/id1450038993?mt=12)]
 - [Notion](https://www.notion.so/) - Uber comprehensive "all-in-one" workplace(?) [`brew install --cask notion`]
